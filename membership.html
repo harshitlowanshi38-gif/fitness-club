@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Membership | Power Fitness Club</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
+<style>
+.plan-card .plan-img{display:block;width:100%;height:190px;object-fit:cover;border-radius:10px;margin-bottom:18px}
+.membership-section .plan-card{overflow:hidden}
+.about-details .program-card img{display:block;width:100%;height:200px;object-fit:cover}
+</style>
+<style>
+:root{--accent:#ffc814}
+.membership-section .plan-card,.about-details .program-card{background:#161617;color:#fff;border:2px solid #2c2c2e;border-radius:18px;overflow:hidden}
+.membership-section .plan-card.featured{border-color:var(--accent)}
+.membership-section .plan-card h3{color:#fff;font-size:26px}
+.membership-section .plan-card h3::after{content:"";display:block;width:90px;height:4px;margin:12px auto;background:var(--accent)}
+.membership-section .plan-card h2{color:var(--accent)}
+.membership-section .plan-card p,.membership-section .plan-card small,.about-details .program-card p{color:#fff}
+.about-details .program-card h3{color:var(--accent)}
+.membership-section .plan-card .plan-img{height:210px;border-radius:12px}
+</style>
+<style>
+.membership-section .plan-container,.about-details .program-container{display:grid;grid-template-columns:1fr 1fr;gap:22px;max-width:1200px;margin:30px auto 0}
+.membership-section .plan-card,.about-details .program-card{position:relative;width:auto;max-width:none;margin:0;min-height:300px;padding:26px 28px;text-align:left;transform:none}
+.membership-section .plan-card:last-child,.about-details .program-card:last-child{grid-column:1/-1}
+.membership-section .plan-card .plan-img,.about-details .program-card img{position:absolute;right:0;top:0;margin:0;width:58%;height:100%;border-radius:0;object-fit:cover;-webkit-mask-image:linear-gradient(90deg,transparent,#000 35%);mask-image:linear-gradient(90deg,transparent,#000 35%)}
+.membership-section .plan-card>:not(img),.about-details .program-card>:not(img){position:relative;max-width:52%;text-align:left}
+.membership-section .plan-card h3::after{margin:12px 0}
+.about-details .program-card h3::after{content:"";display:block;width:90px;height:4px;margin:12px 0;background:var(--accent)}
+.membership-section .plan-card .btn{display:inline-block;margin-top:10px}
+@media(max-width:800px){
+.membership-section .plan-container,.about-details .program-container{grid-template-columns:1fr}
+.membership-section .plan-card .plan-img,.about-details .program-card img{position:static;display:block;width:100%;height:200px;margin-bottom:16px;-webkit-mask-image:none;mask-image:none}
+.membership-section .plan-card>:not(img),.about-details .program-card>:not(img){max-width:100%}
+}
+</style>
+</head>
+
+<body>
+
+<header class="navbar">
+    <div class="logo">
+    
+        <h2>POWER <span>FITNESS</span></h2>
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="programs.html">Programs</a>
+        <a href="trainers.html">Trainers</a>
+        <a href="membership.html">Membership</a>
+        <a href="diet.html">Diet</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="page-banner">
+    <h1>MEMBERSHIP PLANS</h1>
+    <p>Choose Your Perfect Fitness Plan</p>
+</section>
+
+<section class="membership-section">
+
+    <h4>OUR PRICING</h4>
+    <h2>CHOOSE YOUR MEMBERSHIP</h2>
+
+    <div class="plan-container">
+
+        <div class="plan-card">
+            <img class="plan-img" src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=600&h=400&fit=crop" alt="Basic Plan">
+            <h3>BASIC PLAN</h3>
+            <h2>₹999 <small>/ Month</small></h2>
+
+            <p>✔ Gym Access</p>
+            <p>✔ Basic Equipment</p>
+            <p>✔ Locker Facility</p>
+            <p>✔ General Workout Area</p>
+
+            <a href="contact.html" class="btn">Join Now</a>
+        </div>
+
+        <div class="plan-card featured">
+            <img class="plan-img" src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=600&h=400&fit=crop" alt="Standard Plan">
+            <h3>STANDARD PLAN</h3>
+            <h2>₹1799 <small>/ Month</small></h2>
+
+            <p>✔ Full Gym Access</p>
+            <p>✔ Trainer Guidance</p>
+            <p>✔ Diet Guidance</p>
+            <p>✔ Cardio Equipment</p>
+            <p>✔ Fitness Assessment</p>
+
+            <a href="contact.html" class="btn">Join Now</a>
+        </div>
+
+        <div class="plan-card">
+            <img class="plan-img" src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600&h=400&fit=crop" alt="Premium Plan">
+            <h3>PREMIUM PLAN</h3>
+            <h2>₹3499 <small>/ Month</small></h2>
+
+            <p>✔ All Gym Facilities</p>
+            <p>✔ Personal Training</p>
+            <p>✔ Custom Workout Plan</p>
+            <p>✔ Nutrition Guidance</p>
+            <p>✔ Progress Tracking</p>
+
+            <a href="contact.html" class="btn">Join Now</a>
+        </div>
+
+    </div>
+</section>
+
+<section class="about-details">
+    <h2>MEMBERSHIP BENEFITS</h2>
+
+    <div class="program-container">
+
+        <div class="program-card">
+            <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?w=600&h=400&fit=crop" alt="Modern Equipment">
+            <h3>Modern Equipment</h3>
+            <p>Access to a variety of gym equipment for different exercises.</p>
+        </div>
+
+        <div class="program-card">
+            <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=600&h=400&fit=crop" alt="Expert Guidance">
+            <h3>Expert Guidance</h3>
+            <p>Get support from trainers to understand workout techniques.</p>
+        </div>
+
+        <div class="program-card">
+            <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=600&h=400&fit=crop" alt="Friendly Environment">
+            <h3>Friendly Environment</h3>
+            <p>Enjoy a welcoming environment for your fitness journey.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="contact-cta">
+    <h2>HAVE QUESTIONS ABOUT MEMBERSHIP?</h2>
+    <p>Contact our team to learn more about available plans.</p>
+    <a href="contact.html" class="btn">Contact Us</a>
+</section>
+
+<footer>
+    <div class="footer-container">
+
+        <div>
+            <h2>POWER <span>FITNESS</span></h2>
+            <p>Build Strength. Stay Healthy. Live Better.</p>
+        </div>
+
+        <div>
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="programs.html">Programs</a>
+        </div>
+
+        <div>
+            <h3>Contact</h3>
+            <p>Phone: +91 7067914284</p>
+            <p>Email: info@powerfitnessclub.com</p>
+        </div>
+
+    </div>
+
+    <p class="copyright">© 2026 Power Fitness Club. All Rights Reserved.</p>
+</footer>
+
+<script>
+window.addEventListener("load", function () {
+    var logo = document.querySelector(".logo span");
+    if (logo) document.documentElement.style.setProperty("--accent", getComputedStyle(logo).color);
+});
+</script>
+</body>
+</html>

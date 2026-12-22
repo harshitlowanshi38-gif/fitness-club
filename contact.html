@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Power Fitness Club</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+
+<body>
+
+<header class="navbar">
+    <div class="logo">
+        
+        <h2>POWER <span>FITNESS</span></h2>
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="programs.html">Programs</a>
+        <a href="trainers.html">Trainers</a>
+        <a href="membership.html">Membership</a>
+        <a href="diet.html">Diet</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="page-banner">
+    <h1>CONTACT US</h1>
+    <p>We Are Here To Help You</p>
+</section>
+
+<section class="about-details">
+
+    <h2>GET IN TOUCH</h2>
+
+    <div class="program-container">
+
+        <div class="program-card">
+            <h3>Our Address</h3>
+            <p>Power Fitness Club</p>
+            <p>Indore, Madhya Pradesh, India</p>
+        </div>
+
+        <div class="program-card">
+            <h3>Phone Number</h3>
+            <p>+91 7067914284</p>
+            <p>Monday - Saturday</p>
+        </div>
+
+        <div class="program-card">
+            <h3>Email Address</h3>
+            <p>info@powerfitnessclub.com</p>
+            <p>We welcome your enquiries.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="contact-form-section">
+
+    <h4>CONTACT FORM</h4>
+    <h2>SEND US A MESSAGE</h2>
+
+    <form id="contactForm">
+
+        <input type="text" id="name"
+               placeholder="Your Full Name" required>
+
+        <input type="email" id="email"
+               placeholder="Your Email Address" required>
+
+        <input type="tel" id="phone"
+               placeholder="Your Phone Number"
+               pattern="[0-9]{10}" required>
+
+        <select id="subject" required>
+            <option value="">Select Your Enquiry</option>
+            <option>Membership</option>
+            <option>Personal Training</option>
+            <option>Gym Programs</option>
+            <option>Other</option>
+        </select>
+
+        <textarea id="message"
+                  placeholder="Write Your Message"
+                  required></textarea>
+
+        <button type="submit" class="btn">
+            Send Message
+        </button>
+
+        <p id="formStatus"></p>
+
+    </form>
+
+</section>
+
+<section class="contact-cta">
+    <h2>LET'S START YOUR FITNESS JOURNEY</h2>
+    <p>We look forward to hearing from you.</p>
+    <a href="membership.html" class="btn">View Membership</a>
+</section>
+
+<footer>
+    <div class="footer-container">
+
+        <div>
+            <h2>POWER <span>FITNESS</span></h2>
+            <p>Build Strength. Stay Healthy. Live Better.</p>
+        </div>
+
+        <div>
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="programs.html">Programs</a>
+        </div>
+
+        <div>
+            <h3>Contact</h3>
+            <p>Phone: +91 7067914284</p>
+            <p>Email: info@powerfitnessclub.com</p>
+        </div>
+
+    </div>
+
+    <p class="copyright">
+        © 2026 Power Fitness Club. All Rights Reserved.
+    </p>
+</footer>
+
+<script>
+document.getElementById("contactForm").addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    const name = document.getElementById("name").value;
+
+    document.getElementById("formStatus").textContent =
+        "Thank you " + name + "! Your message has been received on this page.";
+
+    this.reset();
+});
+</script>
+
+</body>
+</html>
