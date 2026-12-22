@@ -1,0 +1,137 @@
+
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes gone{to{opacity:0;visibility:hidden}}
+
+#load{animation:gone .5s 1s forwards}
+#load i{animation:spin .8s linear infinite}
+
+@keyframes rise{
+from{opacity:0;transform:translateY(60px) skewY(4deg)}
+to{opacity:1;transform:none}
+}
+
+@keyframes pop{
+from{opacity:0;transform:scale(.8) translateX(80px)}
+to{opacity:1;transform:none}
+}
+
+@keyframes sl{
+from{opacity:0;transform:translateX(-80px)}
+to{opacity:1;transform:none}
+}
+
+@keyframes sr{
+from{opacity:0;transform:translateX(80px)}
+to{opacity:1;transform:none}
+}
+
+@keyframes float{50%{transform:translateY(-28px) rotate(12deg)}}
+@keyframes mq{to{transform:translateX(-50%)}}
+@keyframes gradmove{50%{background-position:100% 50%}}
+@keyframes glow{50%{box-shadow:0 0 50px rgba(255,90,31,.9)}}
+@keyframes cnt{to{--n:var(--t)}}
+
+@property --n{
+syntax:"<integer>";
+initial-value:0;
+inherits:false
+}
+
+.hero h1 span{display:block;overflow:hidden}
+.hero h1 span b{
+display:block;
+animation:rise 1s cubic-bezier(.2,.8,.2,1) both
+}
+
+.hero h1 span:nth-child(2) b{animation-delay:.2s}
+.hero h1 span:nth-child(3) b{animation-delay:.4s}
+
+.hero .ph{
+animation:pop 1.2s .5s cubic-bezier(.2,.8,.2,1) both
+}
+
+.hero p.lead,.hero .btns{animation:rise 1s .8s both}
+
+.hero{
+background-size:200% 200%;
+animation:gradmove 14s ease infinite
+}
+
+.shape{animation:float 7s ease-in-out infinite}
+.shape.s2{animation-duration:10s;animation-delay:-3s}
+
+.marq div{animation:mq 22s linear infinite}
+.marq:hover div{animation-play-state:paused}
+
+.btn.p{animation:glow 2.6s ease-in-out infinite}
+
+.page-hero h1{
+background:linear-gradient(90deg,#fff,var(--ac),#fff);
+background-size:200%;
+-webkit-background-clip:text;
+background-clip:text;
+color:transparent;
+animation:gradmove 6s linear infinite
+}
+
+.card{
+transition:transform .4s,box-shadow .4s,border-color .4s
+}
+
+.grid .card:hover{
+transform:perspective(900px) rotateX(4deg) rotateY(-5deg) translateY(-8px);
+box-shadow:0 24px 50px rgba(255,90,31,.2);
+border-color:var(--ac)
+}
+
+.sh h2{
+position:relative;
+display:inline-block
+}
+
+.sh h2:after{
+content:"";
+display:block;
+height:4px;
+width:70px;
+background:var(--grad);
+margin-top:10px;
+transition:width .6s
+}
+
+.sh:hover h2:after{width:100%}
+
+@supports (animation-timeline:view()){
+.rv,.card,.sh,.split>*{
+animation:rise both linear;
+animation-timeline:view();
+animation-range:entry 0% cover 30%
+}
+
+.split>:first-child{animation-name:sl}
+.split>:last-child{animation-name:sr}
+.split.rev>:first-child{animation-name:sr}
+.split.rev>:last-child{animation-name:sl}
+
+.count{font-size:0}
+
+.count:after{
+font-size:3rem;
+counter-reset:n var(--n);
+content:counter(n) attr(data-s);
+animation:cnt 2.5s ease-out both;
+animation-timeline:view();
+animation-range:entry 0% cover 40%
+}
+}
+
+@media(prefers-reduced-motion:reduce){
+.count{font-size:inherit!important}
+.count:after{content:none!important}
+*,*:before,*:after{
+animation:none!important;
+transition:none!important;
+scroll-behavior:auto!important
+}
+#load{display:none}
+}

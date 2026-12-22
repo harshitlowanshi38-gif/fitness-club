@@ -1,0 +1,559 @@
+
+/* =================================
+   POWER FITNESS CLUB
+   MAIN WEBSITE STYLING
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --black: #080808;
+    --dark: #111111;
+    --card: #181818;
+    --red: #ff2525;
+    --white: #ffffff;
+    --gray: #b5b5b5;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--black);
+    color: var(--white);
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: var(--white);
+}
+
+img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+h1, h2, h3, h4 {
+    line-height: 1.2;
+}
+
+h4 {
+    color: var(--red);
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+/* NAVBAR */
+
+.navbar {
+    width: 100%;
+    min-height: 85px;
+    padding: 15px 6%;
+    background: #090909;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    border-bottom: 1px solid #292929;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+.logo h2 {
+    font-size: 22px;
+    font-weight: 900;
+}
+
+.logo span,
+footer span {
+    color: var(--red);
+}
+
+.navbar nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+.navbar nav a {
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navbar nav a:hover {
+    color: var(--red);
+}
+
+.join-btn {
+    background: var(--red);
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+/* BUTTONS */
+
+.btn {
+    display: inline-block;
+    padding: 13px 28px;
+    margin-top: 18px;
+    background: var(--red);
+    color: var(--white);
+    border: 2px solid var(--red);
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: transparent;
+    color: var(--red);
+    transform: translateY(-3px);
+}
+
+.btn.outline {
+    background: transparent;
+    margin-left: 10px;
+}
+
+.btn.outline:hover {
+    background: var(--red);
+    color: white;
+}
+
+/* HOME HERO */
+
+.hero {
+    min-height: 650px;
+    padding: 100px 8%;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(90deg, rgba(0,0,0,.95), rgba(0,0,0,.45)),
+        url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1600")
+        center/cover no-repeat;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.hero h1 {
+    font-size: 58px;
+    font-weight: 900;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    display: block;
+    color: var(--red);
+}
+
+.hero p {
+    color: #dddddd;
+    max-width: 600px;
+    font-size: 17px;
+}
+
+/* PAGE BANNER */
+
+.page-banner {
+    min-height: 280px;
+    padding: 70px 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background:
+        linear-gradient(rgba(0,0,0,.75), rgba(0,0,0,.85)),
+        url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1400")
+        center/cover no-repeat;
+}
+
+.page-banner h1 {
+    font-size: 45px;
+    font-weight: 900;
+    color: var(--white);
+}
+
+.page-banner p {
+    color: var(--gray);
+    margin-top: 12px;
+}
+
+/* STATISTICS */
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    background: #151515;
+    padding: 45px 6%;
+    text-align: center;
+    gap: 20px;
+}
+
+.stats h2 {
+    color: var(--red);
+    font-size: 38px;
+}
+
+.stats p {
+    color: var(--gray);
+}
+
+/* ABOUT SECTION */
+
+.about-section {
+    padding: 90px 8%;
+    display: flex;
+    align-items: center;
+    gap: 55px;
+}
+
+.about-image,
+.about-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.about-image img {
+    height: 420px;
+    border-radius: 10px;
+}
+
+.about-content h2 {
+    font-size: 38px;
+    margin-bottom: 22px;
+}
+
+.about-content p {
+    color: var(--gray);
+    margin-bottom: 15px;
+}
+
+/* PROGRAMS */
+
+.programs-section,
+.trainers-section,
+.membership-section {
+    padding: 85px 7%;
+    text-align: center;
+}
+
+.programs-section h2,
+.trainers-section h2,
+.membership-section h2 {
+    font-size: 38px;
+    margin-bottom: 40px;
+}
+
+.program-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    margin-top: 35px;
+}
+
+.program-card {
+    background: var(--card);
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: left;
+    border: 1px solid #292929;
+    transition: 0.3s;
+}
+
+.program-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--red);
+}
+
+.program-card img {
+    height: 230px;
+}
+
+.program-card h3 {
+    color: var(--red);
+    font-size: 22px;
+    margin: 20px 20px 10px;
+}
+
+.program-card p {
+    color: var(--gray);
+    margin: 0 20px 15px;
+}
+
+.program-card a {
+    display: inline-block;
+    color: var(--red);
+    margin: 0 20px 20px;
+    font-weight: bold;
+}
+
+/* TRAINERS */
+
+.trainer-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.trainer-card {
+    background: var(--card);
+    padding-bottom: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #292929;
+    transition: 0.3s;
+}
+
+.trainer-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--red);
+}
+
+.trainer-card img {
+    height: 300px;
+}
+
+.trainer-card h3 {
+    color: var(--red);
+    margin: 18px 10px 8px;
+}
+
+.trainer-card p {
+    color: var(--gray);
+    margin: 5px 10px;
+}
+
+/* MEMBERSHIP */
+
+.plan-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    align-items: stretch;
+}
+
+.plan-card {
+    background: var(--card);
+    padding: 35px 20px;
+    border: 1px solid #333;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.plan-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--red);
+}
+
+.plan-card h3 {
+    color: var(--red);
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+
+.plan-card h2 {
+    font-size: 34px;
+    margin-bottom: 25px;
+}
+
+.plan-card small {
+    font-size: 14px;
+    color: var(--gray);
+}
+
+.plan-card p {
+    color: var(--gray);
+    margin: 15px 0;
+}
+
+.featured {
+    border: 2px solid var(--red);
+    background: #201010;
+}
+
+/* ABOUT DETAILS */
+
+.about-details {
+    padding: 75px 7%;
+    text-align: center;
+}
+
+.about-details h2 {
+    font-size: 36px;
+    margin-bottom: 30px;
+}
+
+/* DIET SECTION */
+
+.diet-section {
+    min-height: 400px;
+    padding: 80px 8%;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(90deg, #080808, rgba(0,0,0,.65)),
+        url("https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=1400")
+        center/cover no-repeat;
+}
+
+.diet-section div {
+    max-width: 650px;
+}
+
+.diet-section h2 {
+    font-size: 38px;
+    margin: 20px 0;
+}
+
+.diet-section p {
+    color: var(--gray);
+}
+
+/* CONTACT FORM */
+
+.contact-form-section {
+    max-width: 750px;
+    padding: 70px 30px;
+    margin: auto;
+    text-align: center;
+}
+
+.contact-form-section h2 {
+    font-size: 35px;
+    margin-bottom: 30px;
+}
+
+.contact-form-section form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.contact-form-section input,
+.contact-form-section select,
+.contact-form-section textarea {
+    width: 100%;
+    padding: 16px;
+    background: #191919;
+    color: white;
+    border: 1px solid #444;
+    border-radius: 5px;
+    outline: none;
+    font-size: 15px;
+}
+
+.contact-form-section input:focus,
+.contact-form-section select:focus,
+.contact-form-section textarea:focus {
+    border-color: var(--red);
+}
+
+.contact-form-section textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+.contact-form-section button {
+    width: fit-content;
+}
+
+#formStatus {
+    color: #35d47a;
+}
+
+/* CALL TO ACTION */
+
+.contact-cta {
+    padding: 75px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #230707, #101010);
+}
+
+.contact-cta h2 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.contact-cta p {
+    color: var(--gray);
+}
+
+/* FOOTER */
+
+footer {
+    padding: 60px 7% 20px;
+    background: #050505;
+    border-top: 1px solid #292929;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+    padding-bottom: 35px;
+}
+
+.footer-container h2 {
+    margin-bottom: 15px;
+}
+
+.footer-container h3 {
+    color: var(--red);
+    margin-bottom: 15px;
+}
+
+.footer-container p {
+    color: var(--gray);
+    margin: 8px 0;
+}
+
+.footer-container a {
+    display: block;
+    color: var(--gray);
+    margin: 10px 0;
+    transition: 0.3s;
+}
+
+.footer-container a:hover {
+    color: var(--red);
+    padding-left: 5px;
+}
+
+.copyright {
+    text-align: center;
+    border-top: 1px solid #292929;
+    padding-top: 20px;
+    color: #888;
+    font-size: 14px;
+}
+
+/* SELECTION */
+
+::selection {
+    background: var(--red);
+    color: white;
+}
